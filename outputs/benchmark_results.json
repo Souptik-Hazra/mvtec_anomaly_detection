@@ -1,0 +1,10 @@
+{
+    "resnet50": {
+        "accuracy": 0.8459,
+        "f1_score": 0.7959,
+        "product_accuracy": 1.0,
+        "is_defect_accuracy": 0.8852,
+        "inference_time_ms": 82.51,
+        "params_m": 26.2
+    }
+}
